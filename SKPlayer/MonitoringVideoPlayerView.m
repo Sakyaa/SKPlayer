@@ -9,6 +9,8 @@
 #import "MonitoringVideoPlayerView.h"
 #import "SKPlayer.h"
 
+
+// 动画
 // browser中显示图片动画时长
 #define PlayerHideAnimationDuration 0.4f
 

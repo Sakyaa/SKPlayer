@@ -10,7 +10,7 @@
 
 @interface MonitoringVideoPlayerView : UIView
 
-
+// nihao
 
 /**
  初始化视频播放
