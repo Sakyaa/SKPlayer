@@ -11,7 +11,7 @@
 @interface MonitoringSimplePlayerView : UIView
 /**
  初始化视频播放
- 
+ chan
  @param title 播放标题
  @param videoPath 视频地址
  */
